@@ -53,3 +53,4 @@
 | 2026-12-15 20:18 | PASS | 7/7 | ✓chai-home=349ms；✓chailive-home=687ms；✓chailive-books=174ms；✓chaibuddy-home=128ms；✓chaibuddy-people=168ms；✓ai-proxy-ping=1245ms；✓chai-tf-assess=117ms |
 | 2026-12-16 12:21 | PASS | 7/7 | ✓chai-home=457ms；✓chailive-home=392ms；✓chailive-books=142ms；✓chaibuddy-home=145ms；✓chaibuddy-people=183ms；✓ai-proxy-ping=1191ms；✓chai-tf-assess=148ms |
 | 2026-12-17 07:16 | PASS | 7/7 | ✓chai-home=479ms；✓chailive-home=1753ms；✓chailive-books=163ms；✓chaibuddy-home=113ms；✓chaibuddy-people=150ms；✓ai-proxy-ping=1305ms；✓chai-tf-assess=132ms |
+| 2026-12-18 06:32 | PASS | 7/7 | ✓chai-home=545ms；✓chailive-home=657ms；✓chailive-books=253ms；✓chaibuddy-home=118ms；✓chaibuddy-people=484ms；✓ai-proxy-ping=1178ms；✓chai-tf-assess=116ms |
