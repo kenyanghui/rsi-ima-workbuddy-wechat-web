@@ -1,14 +1,14 @@
-# 飞轮周报 · 2026-12-14（autopilot 自动生成）
+# 飞轮周报 · 2026-12-21（autopilot 自动生成）
 
-## 一、对账（近 7 天体检 9/9 天 PASS · 站内文章累计 0 篇）
+## 一、对账（近 7 天体检 8/8 天 PASS · 站内文章累计 0 篇）
 
-| 2026-12-08 11:51 | PASS | 7/7 | ✓chai-home=336ms；✓chailive-home=287ms；✓chailive-books=141ms；✓chaibuddy-home=132ms；✓chaibuddy-people=439ms；✓ai-proxy-ping=1488ms；✓chai-tf-assess=115ms |
-| 2026-12-09 12:44 | PASS | 7/7 | ✓chai-home=330ms；✓chailive-home=304ms；✓chailive-books=207ms；✓chaibuddy-home=99ms；✓chaibuddy-people=203ms；✓ai-proxy-ping=1327ms；✓chai-tf-assess=145ms |
-| 2026-12-10 15:22 | PASS | 7/7 | ✓chai-home=406ms；✓chailive-home=216ms；✓chailive-books=102ms；✓chaibuddy-home=68ms；✓chaibuddy-people=134ms；✓ai-proxy-ping=1324ms；✓chai-tf-assess=73ms |
-| 2026-12-11 16:22 | PASS | 7/7 | ✓chai-home=409ms；✓chailive-home=444ms；✓chailive-books=157ms；✓chaibuddy-home=111ms；✓chaibuddy-people=201ms；✓ai-proxy-ping=1129ms；✓chai-tf-assess=128ms |
-| 2026-12-12 15:35 | PASS | 7/7 | ✓chai-home=356ms；✓chailive-home=672ms；✓chailive-books=162ms；✓chaibuddy-home=144ms；✓chaibuddy-people=251ms；✓ai-proxy-ping=2992ms；✓chai-tf-assess=118ms |
-| 2026-12-13 14:25 | PASS | 7/7 | ✓chai-home=263ms；✓chailive-home=271ms；✓chailive-books=73ms；✓chaibuddy-home=67ms；✓chaibuddy-people=93ms；✓ai-proxy-ping=1318ms；✓chai-tf-assess=82ms |
-| 2026-12-14 15:37 | PASS | 7/7 | ✓chai-home=338ms；✓chailive-home=390ms；✓chailive-books=61ms；✓chaibuddy-home=66ms；✓chaibuddy-people=93ms；✓ai-proxy-ping=1344ms；✓chai-tf-assess=42ms |
+| 2026-12-14 17:27 | PASS | 7/7 | ✓chai-home=244ms；✓chailive-home=449ms；✓chailive-books=286ms；✓chaibuddy-home=135ms；✓chaibuddy-people=153ms；✓ai-proxy-ping=827ms；✓chai-tf-assess=128ms |
+| 2026-12-15 20:18 | PASS | 7/7 | ✓chai-home=349ms；✓chailive-home=687ms；✓chailive-books=174ms；✓chaibuddy-home=128ms；✓chaibuddy-people=168ms；✓ai-proxy-ping=1245ms；✓chai-tf-assess=117ms |
+| 2026-12-16 12:21 | PASS | 7/7 | ✓chai-home=457ms；✓chailive-home=392ms；✓chailive-books=142ms；✓chaibuddy-home=145ms；✓chaibuddy-people=183ms；✓ai-proxy-ping=1191ms；✓chai-tf-assess=148ms |
+| 2026-12-17 07:16 | PASS | 7/7 | ✓chai-home=479ms；✓chailive-home=1753ms；✓chailive-books=163ms；✓chaibuddy-home=113ms；✓chaibuddy-people=150ms；✓ai-proxy-ping=1305ms；✓chai-tf-assess=132ms |
+| 2026-12-18 06:32 | PASS | 7/7 | ✓chai-home=545ms；✓chailive-home=657ms；✓chailive-books=253ms；✓chaibuddy-home=118ms；✓chaibuddy-people=484ms；✓ai-proxy-ping=1178ms；✓chai-tf-assess=116ms |
+| 2026-12-19 06:10 | PASS | 7/7 | ✓chai-home=218ms；✓chailive-home=320ms；✓chailive-books=85ms；✓chaibuddy-home=67ms；✓chaibuddy-people=106ms；✓ai-proxy-ping=1545ms；✓chai-tf-assess=53ms |
+| 2026-12-20 06:15 | PASS | 7/7 | ✓chai-home=356ms；✓chailive-home=373ms；✓chailive-books=140ms；✓chaibuddy-home=114ms；✓chaibuddy-people=134ms；✓ai-proxy-ping=2741ms；✓chai-tf-assess=145ms |
 
 ## 二、雷达热点 Top5
 
